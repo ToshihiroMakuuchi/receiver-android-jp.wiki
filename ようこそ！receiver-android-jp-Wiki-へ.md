@@ -1,5 +1,3 @@
-# **ようこそ！receiver-android-jp Wiki へ**
-
 このWikiは、Open Drone ID 受信アプリケーションをご自身でビルドし利用する為の手順をご紹介致します。
 
 ## _**もくじ**_
