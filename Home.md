@@ -1,1 +1,14 @@
-Welcome to the receiver-android-jp wiki!
+# ようこそ！receiver android jp Wiki へ  
+
+このWikiは、Open Drone ID 受信アプリケーションをご自身でビルドし利用する為の手順をご紹介致します。  
+
+## _**もくじ**_
+
+### [1. 開発環境の準備](https://github.com/ToshihiroMakuuchi/receiver-android-jp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99)
+### 2. Google Maps APIキーの取得
+### 3. ソースコードの取得とAPIキーの実装
+### [4. Android Studioを使ったビルド](https://github.com/ToshihiroMakuuchi/receiver-android-jp/wiki/4.-Android-Studio%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%93%E3%83%AB%E3%83%89)
+### 5. 実行ファイル(APK)のインストール  
+
+
+難しくないので、是非お試しください。
