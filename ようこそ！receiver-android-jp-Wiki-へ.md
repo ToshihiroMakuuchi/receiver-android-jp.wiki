@@ -2,7 +2,7 @@
 
 ## _**もくじ**_
 
-### 1. [開発環境の準備](https://github.com/ToshihiroMakuuchi/receiver-android-jp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99)
+### [1. 開発環境の準備](https://github.com/ToshihiroMakuuchi/receiver-android-jp/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%BA%96%E5%82%99)
 ### 2. Google Maps APIキーの取得
 ### 3. ソースコードの取得とAPIキーの実装
 ### 4．Android Studioを使ったビルド
