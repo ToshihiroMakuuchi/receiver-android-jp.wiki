@@ -10,4 +10,4 @@
 ### [4. Android Studioを使ったビルド](https://github.com/ToshihiroMakuuchi/receiver-android-jp/wiki/4.-Android-Studio%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E3%83%93%E3%83%AB%E3%83%89)
 
 
-難しくないので、是非お試しください。
+難しくないので、みなさま是非お試しください。
